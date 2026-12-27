@@ -1,10 +1,6 @@
-# Felipe Alfonso Oyola
+<p align="center"><img src="assets/banner.png" alt="Felipe Alfonso Oyola — Frontend Developer | Angular, TypeScript, RxJS, and Signals" width="100%" /></p>
 
-**Frontend Developer** · Bogotá, Colombia
-
-<!-- Add the banner image when assets/banner.png is available:
-![Felipe Alfonso Oyola — Frontend Developer | Angular · TypeScript · RxJS · Signals](assets/banner.png)
--->
+<p align="center">Bogotá, Colombia</p>
 
 ## About me
 
